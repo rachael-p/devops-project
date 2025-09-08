@@ -1,0 +1,5 @@
+A tiny FastAPI service that "automates" paper lookup using the arXiv API.
+
+#### To run: 
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
