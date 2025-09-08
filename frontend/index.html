@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Paper Bot</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <h1>Paper Bot</h1>
+
+  <div class="controls">
+    <input id="q" placeholder="Search papers…" size="40" />
+    <select id="limit">
+      <option value="5" selected>5</option>
+      <option value="10">10</option>
+      <option value="20">20</option>
+    </select>
+    <button id="go">Search</button>
+  </div>
+
+  <div id="status" class="muted"></div>
+  <div id="results"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

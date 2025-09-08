@@ -3,3 +3,9 @@ A tiny FastAPI service that "automates" paper lookup using the arXiv API.
 #### To run: 
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
+cd backend
+uvicorn main:app --reload
+
+sources: 
+python arXiv API wrapper: https://pypi.org/project/arxiv/
+arXiv API documentation: https://info.arxiv.org/help/api/user-manual.html#arxiv-api-users-manual
